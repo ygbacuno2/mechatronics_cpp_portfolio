@@ -1,0 +1,116 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int NUMBER;
+    int guess;
+    int x;
+    
+    cout<<"GAME: GUESS THE NUMBER                                                         ";
+    cout<<"Let someone enter a number.                                                    ";
+    cout<<"Enter Number(0-1000): ";
+    cin>>NUMBER;
+    cout<<"                                                                               ";
+
+    while (NUMBER > 1000 || NUMBER < 0)
+    {
+        if (NUMBER > 1000)
+        {
+            cout << "Number Too High. PLEASE RE-ENTER A NUMBER (0-1000): ";
+        }
+        else
+        {
+            cout << "Number Too Low. PLEASE RE-ENTER A NUMBER (0-1000): ";
+        }
+        cin >> NUMBER;
+    }
+    cout<<"Give the device back to the guesser.                                           ";
+
+    cout<<"Guess the Number(0-1000): ";
+    cin>>guess;
+
+
+while (guess != NUMBER)
+    {
+if (guess>NUMBER)
+    {
+        x=guess-NUMBER;
+    }
+else if (NUMBER>guess)
+    {
+        x=NUMBER-guess;
+    }
+    
+if (x<=30)
+    {
+     cout<<"VERY HOT. ";
+    cout<<"Guess Again.                                                                   ";
+    cout<<"ENTER NUMBER(0-1000): ";
+    cin>>guess;
+    }
+else if (x<=70)
+    {
+        cout<<"HOT. ";
+        cout<<"Guess Again.                                                                   ";
+        cout<<"ENTER NUMBER(0-1000): ";
+        cin>>guess;
+    }
+else if (x<=150)
+    {
+        cout<<"WARM. ";
+        cout<<"Guess Again.                                                                   ";
+        cout<<"ENTER NUMBER(0-1000): ";
+        cin>>guess;
+    }
+else if (x<=300)
+    {
+        cout<<"NEUTRAL. ";
+        cout<<"Guess Again.                                                                   ";
+        cout<<"ENTER NUMBER(0-1000): ";
+        cin>>guess;
+    }
+ else if (300<x<=500)
+    {
+        cout<<"COLD. ";
+        cout<<"Guess Again.                                                                   ";
+        cout<<"ENTER NUMBER(0-1000): ";
+        cin>>guess;
+    }
+else if (x<=700)
+    {
+        cout<<"VERY COLD. ";
+        cout<<"Guess Again.                                                                   ";
+        cout<<"ENTER NUMBER(0-1000): ";
+        cin>>guess;
+    }
+else if (x<=900)
+    {
+        cout<<"FREEEEEEZZZZIINGGG COLD. ";
+        cout<<"Guess Again.                                                                   ";
+        cout<<"ENTER NUMBER(0-1000): ";
+        cin>>guess;
+    }
+else if (x<=1000)
+    {
+        cout<<"Dead Cold. ";
+        cout<<"Guess Again.                                                                   ";
+        cout<<"ENTER NUMBER(0-1000): ";
+        cin>>guess;
+    }
+else
+    {
+        cout<<"Invalid Input. ";
+        cout<<"Guess Again.                                                                   ";
+        cout<<"ENTER NUMBER(0-1000): ";
+        cin>>guess;
+    }
+}
+    cout<<"CONGRATS!";
+  
+return 0;
+}
+
+
+
+
