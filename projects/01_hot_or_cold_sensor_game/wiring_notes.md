@@ -1,3 +1,13 @@
+/*
+Potentiometer: VCC -> 5V, GND -> GND, SIG -> A0
+
+Piezo Buzzer: + -> Pin 8, - -> GND
+
+Green LED: Anode -> 220Ω resistor -> Pin 9, Cathode -> GND
+
+Red LED: Anode -> 220Ω resistor -> Pin 10, Cathode -> GND
+*/
+
 {
   "version": 1,
   "author": "Youi Gaite Bacuño",
